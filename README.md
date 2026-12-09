@@ -1,4 +1,4 @@
-# Paper_Replication_RealMLP_XBoost
+# Paper_Replication_RealMLP_XGBoost
 
 # Replication & Ablation Study: Better by Default (NeurIPS 2024)
 
